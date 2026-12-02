@@ -19,9 +19,17 @@
 #         max_profit=p
 #         print("Highest profit:",max_profit)
 
-profits=[200,450,300]
-min_profit=profits[0]
-for p in profits:
-    if p<min_profit:
-        min_profit=p
-print("minimum profit:",min_profit)
+# profits=[200,450,300]
+# min_profit=profits[0]
+# for p in profits:
+#     if p<min_profit:
+#         min_profit=p
+# print("minimum profit:",min_profit)
+
+n = int(input())
+count = 0
+while n >= 5:
+    n //= 5
+    count +=n
+print(count)
+
